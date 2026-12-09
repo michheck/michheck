@@ -96,3 +96,9 @@ I've led and scaled technical recruiting across high-growth startups and establi
 I'm interested in building useful AI products, collaborating with technical founders and helping recruiting teams work smarter.
 
 [LinkedIn](https://www.linkedin.com/in/michelleheck/) · [Search Desk](https://marazulholdings.com/search-desk) · [Mar Azul](https://marazulholdings.com/)
+
+## Free recruiting guides
+
+- [Boolean Search Library](BOOLEAN-SEARCH-LIBRARY.md)
+- [Technical Recruiter Roadmap](TECHNICAL-RECRUITING-ROADMAP.md)
+- [AI Recruiting Prompt Library](AI-RECRUITING-PROMPTS.md)
