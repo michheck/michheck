@@ -45,6 +45,12 @@ Professional development and technology education focused on helping people buil
 | [Outreach and recruiting lessons](SOURCING-RESOURCES.md#outreach-and-recruiting-lessons) | 5 curated resources |
 | [Search recipes](SOURCING-RESOURCES.md#boolean-and-github-search-recipes) | Boolean and GitHub examples |
 
+### Recruiter resource directory
+
+[![Browse directory](https://img.shields.io/badge/BROWSE-121%20RESOURCE%20ENTRIES-164E63?style=for-the-badge)](RECRUITER-DIRECTORY.md)
+
+Explore newsletters, podcasts, books, sourcing tools, developer utilities, productivity, outreach, interviewing and market research.
+
 ### Featured community repositories
 
 - [Awesome Recruitment](https://github.com/Sjamilla/awesome-recruitment) — Community-curated recruiting tools and learning resources.
