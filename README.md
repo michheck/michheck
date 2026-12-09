@@ -29,6 +29,30 @@ In a recent four-role sourcing exercise, Search Desk helped research 98 prospect
 
 Professional development and technology education focused on helping people build their own digital tools with AI.
 
+## 🔎 The Recruiter's Resource Hub
+
+**A curated library of 40 resources for technical sourcing, talent intelligence and AI-powered recruiting.**
+
+[![Explore the library](https://img.shields.io/badge/EXPLORE-THE%20SOURCING%20LIBRARY-087E8B?style=for-the-badge)](SOURCING-RESOURCES.md)
+
+| Explore | What you'll find |
+|---|---|
+| [Recruiting repositories](SOURCING-RESOURCES.md#recruiting-repositories) | 3 curated resources |
+| [Engineering talent maps](SOURCING-RESOURCES.md#engineering-talent-maps) | 8 curated resources |
+| [Sourcing channels](SOURCING-RESOURCES.md#sourcing-channels) | 11 curated resources |
+| [AI and automation](SOURCING-RESOURCES.md#ai-and-automation) | 2 curated resources |
+| [Recruiter education](SOURCING-RESOURCES.md#recruiter-education) | 11 curated resources |
+| [Outreach and recruiting lessons](SOURCING-RESOURCES.md#outreach-and-recruiting-lessons) | 5 curated resources |
+| [Search recipes](SOURCING-RESOURCES.md#boolean-and-github-search-recipes) | Boolean and GitHub examples |
+
+### Featured community repositories
+
+- [Awesome Recruitment](https://github.com/Sjamilla/awesome-recruitment) — Community-curated recruiting tools and learning resources.
+- [Talent Sourcing Command Center](https://github.com/ohsusannamarie/talent-sourcing-toolkit) — Searchable sourcing library, custom search engines and workflows.
+- [Technical Talent Partner Hub](https://github.com/CannyChiu/TechnicalTalentPartnerHub) — Resources for partnering with engineering and product teams.
+
+These are independent community projects, not products I own. Explore them alongside [Search Desk](https://marazulholdings.com/search-desk).
+
 ## 💼 My background
 
 I've led and scaled technical recruiting across high-growth startups and established technology companies, including Databricks, Uber and Ada.
