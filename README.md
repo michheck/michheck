@@ -65,7 +65,7 @@ I've led and scaled technical recruiting across high-growth startups and establi
 
 | Experience | Highlights |
 | --- | --- |
-| Databricks | Founding member of the Executive Recruiting team at Databricks |
+| Databricks | Founding member of the Executive Recruiting team, partnering with co-founders, VPs and senior engineering leaders on strategic technical and executive hiring |
 | Ada | Built the technical recruiting team from scratch and helped triple the technical organization in one year |
 | Recruiting innovation | Redesigned technical recruiting workflows to improve hiring efficiency and enable engineering hires in as little as seven days |
 
