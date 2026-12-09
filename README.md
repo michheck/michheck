@@ -1,16 +1,14 @@
 # Hi, I'm Michelle Heck 👋
 
-### Technical Recruiting Leader · AI Product Builder · Founder of Mar Azul
+### Technical Recruiting Leader · Building AI Tools for Recruiters
 
 I build AI-powered tools that help recruiters discover, evaluate and engage technical talent. My work combines technical recruiting leadership, talent intelligence and practical AI automation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/michelleheck/)
-[![Search Desk](https://img.shields.io/badge/Search%20Desk-Explore-087E8B)](https://marazulholdings.com/search-desk)
-[![Mar Azul](https://img.shields.io/badge/Mar%20Azul-Website-164E63)](https://marazulholdings.com/)
 
-## 🚀 What I'm building
+## 🤖 AI recruiting tools
 
-### Search Desk — AI-powered recruiting intelligence
+### AI-powered recruiting intelligence
 
 A recruiting application designed to turn a job description into an evidence-backed sourcing strategy.
 
@@ -21,9 +19,9 @@ A recruiting application designed to turn a job description into an evidence-bac
 
 **Early traction:** 20 recruiters testing the product.
 
-In a recent four-role sourcing exercise, Search Desk helped research 98 prospects and produce 396 assessments against role requirements.
+In a recent four-role sourcing exercise, it helped research 98 prospects and produce 396 assessments against role requirements.
 
-[Explore Search Desk](https://marazulholdings.com/search-desk)
+**Want a look?** Message me on [LinkedIn](https://www.linkedin.com/in/michelleheck/) and I'll send you the link.
 
 ### Builder Academy
 
@@ -35,7 +33,7 @@ Professional development and technology education focused on helping people buil
 
 [![Explore the library](https://img.shields.io/badge/EXPLORE-THE%20SOURCING%20LIBRARY-087E8B?style=for-the-badge)](SOURCING-RESOURCES.md)
 
-| Explore | What you'll find |
+| Section | What you'll find |
 |---|---|
 | [Recruiting repositories](SOURCING-RESOURCES.md#recruiting-repositories) | 3 curated resources |
 | [Engineering talent maps](SOURCING-RESOURCES.md#engineering-talent-maps) | 8 curated resources |
@@ -49,7 +47,7 @@ Professional development and technology education focused on helping people buil
 
 [![Browse directory](https://img.shields.io/badge/BROWSE-121%20RESOURCE%20ENTRIES-164E63?style=for-the-badge)](RECRUITER-DIRECTORY.md)
 
-Explore newsletters, podcasts, books, sourcing tools, developer utilities, productivity, outreach, interviewing and market research.
+Newsletters, podcasts, books, sourcing tools, developer utilities, productivity, outreach, interviewing and market research.
 
 ### Featured community repositories
 
@@ -57,7 +55,7 @@ Explore newsletters, podcasts, books, sourcing tools, developer utilities, produ
 - [Talent Sourcing Command Center](https://github.com/ohsusannamarie/talent-sourcing-toolkit) — Searchable sourcing library, custom search engines and workflows.
 - [Technical Talent Partner Hub](https://github.com/CannyChiu/TechnicalTalentPartnerHub) — Resources for partnering with engineering and product teams.
 
-These are independent community projects, not products I own. Explore them alongside [Search Desk](https://marazulholdings.com/search-desk).
+These are independent community projects, not products I own.
 
 ## 💼 My background
 
@@ -86,16 +84,14 @@ I've led and scaled technical recruiting across high-growth startups and establi
 
 | Project | Focus |
 | --- | --- |
-| Search Desk | AI-powered recruiting intelligence |
 | Builder Academy | AI education and digital tool building |
-| Mar Azul | AI products and recruiting innovation |
 | Business Development AI | Exploring AI-assisted prospecting workflows |
 
 ## 🤝 Let's connect
 
 I'm interested in building useful AI products, collaborating with technical founders and helping recruiting teams work smarter.
 
-[LinkedIn](https://www.linkedin.com/in/michelleheck/) · [Search Desk](https://marazulholdings.com/search-desk) · [Mar Azul](https://marazulholdings.com/)
+Message me on [LinkedIn](https://www.linkedin.com/in/michelleheck/) for access to my AI recruiting tools.
 
 ## Free recruiting guides
 
