@@ -6,6 +6,15 @@ I build AI-powered tools that help recruiters discover, evaluate and engage tech
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/michelleheck/)
 
+## 🌊 Recruiters Who Build
+
+A community directory celebrating recruiters who create tools and share knowledge.
+
+- [Explore the creator directory](RECRUITERS-WHO-BUILD.md)
+- [Nominate a creator](https://github.com/michheck/michheck/issues/new?template=creator-nomination.yml)
+- [Awesome AI Recruiting](AWESOME-AI-RECRUITING.md)
+- [Boolean Builder and Hiring Funnel Calculator](tools/index.html) — save the HTML and open locally.
+
 ## 🤖 AI recruiting tools
 
 ### AI-powered recruiting intelligence
