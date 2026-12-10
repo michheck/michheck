@@ -1,0 +1,23 @@
+name: Recruiters Who Build nomination
+description: Nominate a recruiting resource creator
+title: 'Creator nomination: '
+body:
+  - type: input
+    id: creator
+    attributes:
+      label: Creator name
+    validations:
+      required: true
+  - type: input
+    id: resource
+    attributes:
+      label: Original public resource URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Resource description and public professional links
+      description: Do not include private information or imply endorsement.
+    validations:
+      required: true
